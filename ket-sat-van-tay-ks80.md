@@ -23,6 +23,10 @@ Bảo hành	36 Tháng
 Giá Liên hệ 0982770404
 
 -- Tham khảo các mẫu sản phẩm khác
+
+* [Két sắt KS80 khóa vân tay](https://github.com/ketsathanoi/ket-sat-van-tay/wiki/ket-sat-van-tay-ks80)
+* [két sắt cánh đúc ks160 vân tay đen](https://github.com/ketsathanoi/ket-sat-van-tay/wiki/ket-sat-canh-duc-ks160-khoa-van-tay-den)
+
 -- [Xem toàn bộ các mẫu két sắt vân tay](https://ketsathanoi.com/san-pham/ket-sat-van-tay-cao-cap)
 
 # Hình ảnh sản phẩm két sắt vân tay ks80
