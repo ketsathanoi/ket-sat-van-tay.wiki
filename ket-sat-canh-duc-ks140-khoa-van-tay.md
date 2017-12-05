@@ -22,6 +22,17 @@ Bảo hành	36 Tháng
 
 Giá	Liên hệ 0982770404
 
+
+-- Tham khảo các mẫu sản phẩm khác
+
+* [Két Sắt Cánh Đúc KS140 Vân Tay](https://github.com/ketsathanoi/ket-sat-van-tay/wiki/ket-sat-chong-chay-kcc200-khoa-van-tay-den)
+* [Két sắt cánh đúc 1700 vân tay](https://github.com/ketsathanoi/ket-sat-van-tay/wiki/ket-sat-canh-duc-1700-khoa-van-tay)
+* [Két sắt két bạc chống cháy kcc200 khóa vân tay đen](https://github.com/ketsathanoi/ket-sat-van-tay/wiki/ket-sat-chong-chay-kcc200-khoa-van-tay-den)
+
+-- [Xem toàn bộ các mẫu két sắt vân tay](https://ketsathanoi.com/san-pham/ket-sat-van-tay-cao-cap)
+
+
+
 ## Hình ảnh sản phẩm két sắt cánh đúc ks140 khóa vân tay
 
 ![két sắt cánh đúc ks140 khóa vân tay](https://ketsathanoi.com/public/source/ket-sat-van-tay/ks140/ket-sat-canh-duc-ks160-van-tay-den-moi-12.jpg)
