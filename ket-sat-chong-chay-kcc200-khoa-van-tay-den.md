@@ -29,3 +29,29 @@ Giá	Liên hệ 0982770404
 ![két sắt chống cháy kcc200 khóa vân tay](https://ketsathanoi.com/public/source/ket-sat-van-tay/KCC200/kcc200%20van%20tay%20den%20moi%201.jpg)
 ![két sắt chống cháy kcc200 khóa vân tay](https://ketsathanoi.com/public/source/ket-sat-van-tay/KCC200/kcc200%20van%20tay%20den%20moi%202.jpg)
 ![két sắt chống cháy kcc200 khóa vân tay](https://ketsathanoi.com/public/source/ket-sat-van-tay/KCC200/kcc200%20vantay%20moi%203.jpg)
+
+
+
+Được sản xuất bởi dòng máy móc và máy móc tiên tiến nhất của Châu Á,
+
+Két sắt két bạc KS80 khóa vân tay là một sự lựa chọn đáng tin cậy cho việc lưu trữ tài sản để bảo quản tiền và tài liệu.
+
+Đặc điểm kết cấu và kỹ thuật: Thiết kế bố trí khoa học, đảm bảo không gian lưu trữ rộng rãi nhưng luôn đảm bảo an toàn.
+
+Cửa là thép rắn với một tấm thép dày.
+
+Khóa bằng dấu vân tay của ks80 bằng cách sử dụng công nghệ bảo mật tiên tiến. Cửa khoang tạo ra hình ảnh tiêu chuẩn của thang để khớp với thân xe tăng tạo ra một liên kết chặt chẽ với tất cả các hình thức chữa cháy và phòng cháy để đảm bảo lửa.
+
+## Chính sách bán hàng
+
+–  Cam kết sản phẩm chính hãng và mới 100%
+
+–  Miễn phí vận chuyển trong nội thành Hồ Chí Minh và Hà Nội giao hàng tận nơi nhanh chóng
+
+– Tư vấn kê đặt ,hướng dẫn sử dụng, bảo hành tại nhà
+
+– Thanh toán khi nhận hàng và đã kiểm tra kĩ lưỡng (có thể chuyển khoản)
+
+– Lỗi 1 đổi 1 trong vòng 6 tháng, linh động cho khách hàng  đổi két khác khi khách hàng không ưng ý
+
+–  Đổi trả miễn phí với các sản lỗi do nhà sản xuất
